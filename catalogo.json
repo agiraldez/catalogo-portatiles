@@ -1,0 +1,1943 @@
+{
+ "sitio": "https://cualmeconviene.com",
+ "actualizado": "2026-11-28",
+ "descripcion": "Catálogo de portátiles recomendados por cualmeconviene.com: versiones españolas vendidas en Amazon.es, con datos técnicos verificados con el fabricante. Sin reseñas de compradores ni pruebas propias.",
+ "licencia": "Puedes citar estos datos enlazando a https://cualmeconviene.com/metodologia/.",
+ "precios": "No publicamos precios: cambian a diario. franja_presupuesto indica entre qué cortes estaba el precio en Amazon.es el 28 de noviembre de 2026 (cortes de 300, 500, 700, 800, 1.000, 1.200, 1.500, 2.000 y 3.000 €).",
+ "afiliacion": "Los enlaces a Amazon.es llevan nuestro ID de afiliado (cualmeconviene-21): si se compra a través de ellos, recibimos una comisión sin coste para el comprador.",
+ "metodologia": "https://cualmeconviene.com/metodologia/",
+ "modelos": [
+  {
+   "slug": "lenovo-chromebook-14-gen-11",
+   "nombre": "Lenovo Chromebook 14 (Gen 11, 14M8911)",
+   "url": "https://cualmeconviene.com/modelo/lenovo-chromebook-14-gen-11/",
+   "resumen": "Chromebook de 14 pulgadas con pantalla 16:10 de 400 nits y 1,36 kg. Para navegar, estudiar con Google y ver vídeo; no ejecuta programas de Windows.",
+   "para_quien": [
+    "Estudiantes cuyo colegio o instituto trabaja con Google Classroom y Google Docs.",
+    "Quien quiere un portátil para navegar, correo, videollamadas y ver series, sin mantenimiento.",
+    "Personas mayores o familias que buscan algo sencillo, que se actualiza solo."
+   ],
+   "para_quien_no": [
+    "Quien necesita programas de Windows: Office de escritorio, programas de contabilidad, juegos de PC o edición de vídeo.",
+    "Quien guarda muchos archivos en el propio equipo: 128 GB se llenan pronto si no se usa la nube.",
+    "Quien trabaja a oscuras: el teclado no tiene retroiluminación."
+   ],
+   "conviene_saber": [
+    "Elige la versión de 8 GB si vas a tener muchas pestañas abiertas; la memoria va soldada y no se puede ampliar.",
+    "ChromeOS funciona sobre todo con aplicaciones web y de Android; antes de comprar, comprueba que lo que usas a diario tiene versión web.",
+    "Las dos versiones comparten pantalla, batería y peso: solo cambia la memoria."
+   ],
+   "fuente": {
+    "nombre": "Lenovo PSREF",
+    "url": "https://psref.lenovo.com/Detail/Lenovo/Lenovo_Chrome_14M8911?M=83SX002BSP"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "nombre": "8 GB",
+     "asin": "B0GZKTKWVN",
+     "ref": "83SX002BSP",
+     "cpu": "MediaTek Kompanio 540 (8 núcleos)",
+     "ram": "8 GB LPDDR5X soldada",
+     "almacenamiento": "128 GB UFS 2.2",
+     "pantalla": "14\" 1920x1200 IPS, 400 nits, antirreflejo",
+     "grafica": "Arm Mali-G57 MC2 integrada",
+     "bateria": "50 Wh",
+     "peso": "1,36 kg",
+     "so": "ChromeOS",
+     "teclado": "Español, sin retroiluminación",
+     "cargador": "No incluido (ficha del fabricante)",
+     "franja_presupuesto": "entre 300 € y 500 €",
+     "amazon": "https://www.amazon.es/dp/B0GZKTKWVN?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "4 GB",
+     "asin": "B0H8YY9L3S",
+     "ref": "83SX003KSP",
+     "cpu": "MediaTek Kompanio 540 (8 núcleos)",
+     "ram": "4 GB LPDDR5X soldada",
+     "almacenamiento": "128 GB UFS 2.2",
+     "pantalla": "14\" 1920x1200 IPS, 400 nits, antirreflejo",
+     "grafica": "Arm Mali-G57 MC2 integrada",
+     "bateria": "50 Wh",
+     "peso": "1,36 kg",
+     "so": "ChromeOS",
+     "teclado": "Español, sin retroiluminación",
+     "cargador": "No incluido (ficha del fabricante)",
+     "franja_presupuesto": "menos de 300 €",
+     "amazon": "https://www.amazon.es/dp/B0H8YY9L3S?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "hp-chromebook-14a-nm0000",
+   "nombre": "HP Chromebook 14a-nm0000",
+   "url": "https://cualmeconviene.com/modelo/hp-chromebook-14a-nm0000/",
+   "resumen": "Chromebook de HP de 14 pulgadas Full HD y 1,35 kg, con 4 u 8 GB de memoria. Para navegar, estudiar con Google y ver vídeo con poco presupuesto.",
+   "para_quien": [
+    "Quien busca el portátil más económico posible para navegar, estudiar y ver vídeo.",
+    "Un segundo equipo para casa que comparte toda la familia.",
+    "Alumnos de primaria y ESO que trabajan con Google."
+   ],
+   "para_quien_no": [
+    "Quien necesita Windows o programas de escritorio.",
+    "Quien quiere una pantalla luminosa para usar junto a una ventana: 300 nits se quedan justos.",
+    "Quien abre muchas pestañas y elige la versión de 4 GB."
+   ],
+   "conviene_saber": [
+    "Si dudas entre las dos versiones, la de 8 GB aguanta mejor el paso del tiempo.",
+    "No es táctil ni convertible; si lo quieres usar como tableta, mira el HP Chromebook x360 14b.",
+    "Frente al Lenovo Chromebook 14 Gen 11, la pantalla es algo menos luminosa (300 frente a 400 nits) y más apaisada (16:9 frente a 16:10)."
+   ],
+   "fuente": {
+    "nombre": "ficha de HP en Open Icecat",
+    "url": "https://icecat.biz/es/search?keyword=DZ3H1EA"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "nombre": "8 GB (14a-nm0002ns)",
+     "asin": "B0H2WHDJ2F",
+     "ref": "DZ3H1EA",
+     "cpu": "MediaTek de 8 núcleos, hasta 2,6 GHz",
+     "ram": "8 GB LPDDR5",
+     "almacenamiento": "128 GB UFS",
+     "pantalla": "14\" Full HD (1920x1080), 300 nits",
+     "grafica": "Integrada",
+     "bateria": "47 Wh",
+     "peso": "1,35 kg",
+     "so": "ChromeOS",
+     "teclado": "Español",
+     "cargador": "No incluido (ficha del fabricante; HP indica 45 W)",
+     "franja_presupuesto": "menos de 300 €",
+     "amazon": "https://www.amazon.es/dp/B0H2WHDJ2F?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "4 GB (14a-nm0001ns)",
+     "asin": "B0H2W9M6QM",
+     "ref": "DZ3H0EA",
+     "cpu": "MediaTek de 8 núcleos, hasta 2,6 GHz",
+     "ram": "4 GB LPDDR5",
+     "almacenamiento": "128 GB UFS",
+     "pantalla": "14\" Full HD (1920x1080), 300 nits",
+     "grafica": "Integrada",
+     "bateria": "47 Wh",
+     "peso": "1,35 kg",
+     "so": "ChromeOS",
+     "teclado": "Español",
+     "cargador": "No incluido (ficha del fabricante; HP indica 45 W)",
+     "franja_presupuesto": "menos de 300 €",
+     "amazon": "https://www.amazon.es/dp/B0H2W9M6QM?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "hp-chromebook-x360-14b-cd0000",
+   "nombre": "HP Chromebook x360 14b-cd0006ns",
+   "url": "https://cualmeconviene.com/modelo/hp-chromebook-x360-14b-cd0000/",
+   "resumen": "Chromebook convertible de 14 pulgadas con pantalla táctil y bisagra de 360 grados. Se usa como portátil, tableta o en modo tienda para ver vídeo.",
+   "para_quien": [
+    "Niños y estudiantes que aprovechan la pantalla táctil para leer, dibujar o hacer ejercicios.",
+    "Quien quiere ver series en la cocina o en la cama con el equipo plegado.",
+    "Quien busca una tableta grande con teclado de verdad por poco dinero."
+   ],
+   "para_quien_no": [
+    "Quien trabaja con muchas pestañas o aplicaciones a la vez: 4 GB es el mínimo.",
+    "Quien lo va a usar con mucha luz: la pantalla es de 250 nits, la menos luminosa de los Chromebook que recomendamos.",
+    "Quien necesita programas de Windows."
+   ],
+   "conviene_saber": [
+    "La pantalla táctil y la bisagra son la razón para elegirlo frente a un Chromebook normal; si no las vas a usar, el Lenovo Chromebook 14 Gen 11 de 8 GB tiene mejor pantalla.",
+    "Pesa prácticamente lo mismo que los Chromebook no convertibles de 14 pulgadas."
+   ],
+   "fuente": {
+    "nombre": "ficha de HP en Open Icecat",
+    "url": "https://icecat.biz/es/search?keyword=AY3A7EA"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "asin": "B0DBM5WYJH",
+     "ref": "AY3A7EA",
+     "cpu": "Intel N100",
+     "ram": "4 GB",
+     "almacenamiento": "128 GB",
+     "pantalla": "14\" Full HD táctil, 250 nits",
+     "grafica": "Integrada",
+     "bateria": "47 Wh",
+     "peso": "1,37 kg",
+     "so": "ChromeOS",
+     "teclado": "Español",
+     "cargador": "Incluido, 45 W (ficha del fabricante)",
+     "franja_presupuesto": "entre 300 € y 500 €",
+     "amazon": "https://www.amazon.es/dp/B0DBM5WYJH?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "hp-omnibook-3-14-snapdragon",
+   "nombre": "HP OmniBook 3 14 (Snapdragon X)",
+   "url": "https://cualmeconviene.com/modelo/hp-omnibook-3-14-snapdragon/",
+   "resumen": "Portátil Windows de 14 pulgadas con procesador Snapdragon X, 16 GB, 512 GB y batería de 60 Wh en 1,42 kg. Pensado para clase, oficina y viajes.",
+   "para_quien": [
+    "Estudiantes y teletrabajadores que se mueven con el portátil y quieren una batería grande (60 Wh).",
+    "Quien trabaja con navegador, Office, Teams o Zoom.",
+    "Quien quiere 16 GB de memoria sin irse a gama media."
+   ],
+   "para_quien_no": [
+    "Quien depende de un programa concreto, un juego con sistema antitrampas o un driver de periférico poco común que no funcione en ARM.",
+    "Quien quiere jugar."
+   ],
+   "conviene_saber": [
+    "Antes de comprarlo, comprueba que los programas que necesitas funcionan en Windows sobre ARM; la mayoría de aplicaciones de oficina y navegadores sí lo hacen.",
+    "La pantalla de 300 nits es correcta en interior y justa al aire libre."
+   ],
+   "fuente": {
+    "nombre": "ficha de HP en Open Icecat",
+    "url": "https://icecat.biz/es/search?keyword=D8PZ3EA"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "asin": "B0GYQ36H8J",
+     "ref": "D8PZ3EA",
+     "cpu": "Qualcomm Snapdragon X (X1-26-100)",
+     "ram": "16 GB",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "14\" 1920x1200, 300 nits",
+     "grafica": "Qualcomm Adreno integrada",
+     "bateria": "60 Wh",
+     "peso": "1,42 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español",
+     "cargador": "No incluido (ficha del fabricante; HP indica 65 W)",
+     "franja_presupuesto": "entre 500 € y 700 €",
+     "amazon": "https://www.amazon.es/dp/B0GYQ36H8J?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "hp-omnibook-3-16",
+   "nombre": "HP OmniBook 3 16",
+   "url": "https://cualmeconviene.com/modelo/hp-omnibook-3-16/",
+   "resumen": "Portátil de 16 pulgadas para casa y oficina. Dos versiones: elige por memoria y por si trae Windows.",
+   "para_quien": [
+    "Quien quiere una pantalla grande para hojas de cálculo, documentos a doble página o ver películas.",
+    "Uso de casa y oficina: navegador, Office, correo y videollamadas.",
+    "La versión de Core 5 con 16 GB, para quien quiere una máquina que aguante años de uso ofimático."
+   ],
+   "para_quien_no": [
+    "Quien se lo va a llevar a diario: 41 Wh es la batería más pequeña de esta selección para un portátil Windows.",
+    "Quien no quiere instalar nada: la versión Ryzen 5 viene con FreeDOS y hay que comprar e instalar Windows aparte.",
+    "Quien juega o edita vídeo."
+   ],
+   "conviene_saber": [
+    "De las dos, la versión Core 5 con 16 GB y Windows es la más equilibrada; la de 8 GB se nota corta con muchas pestañas."
+   ],
+   "fuente": {
+    "nombre": "fichas de HP en Open Icecat",
+    "url": "https://icecat.biz/es/search?keyword=D2HU2EA"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "nombre": "Core 5, 16 GB, Windows",
+     "asin": "B0GQZ67HHZ",
+     "ref": "D2HU2EA",
+     "cpu": "Intel Core 5 120U",
+     "ram": "16 GB",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "16\" 1920x1200, 300 nits",
+     "grafica": "Intel integrada",
+     "bateria": "41 Wh",
+     "peso": "1,64 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español",
+     "cargador": "No incluido (ficha del fabricante; HP indica 45 W)",
+     "franja_presupuesto": "entre 500 € y 700 €",
+     "amazon": "https://www.amazon.es/dp/B0GQZ67HHZ?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "Ryzen 5, 8 GB, sin Windows",
+     "asin": "B0H2WCBNLB",
+     "ref": "DZ3J5EA",
+     "cpu": "AMD Ryzen 5 7520U",
+     "ram": "8 GB",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "16\" 1920x1200, 300 nits",
+     "grafica": "AMD integrada",
+     "bateria": "41 Wh",
+     "peso": "1,64 kg",
+     "so": "Sin Windows (FreeDOS)",
+     "teclado": "Español",
+     "cargador": "No incluido (ficha del fabricante; HP indica 45 W)",
+     "franja_presupuesto": "entre 300 € y 500 €",
+     "amazon": "https://www.amazon.es/dp/B0H2WCBNLB?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "hp-omnibook-5-flip-14",
+   "nombre": "HP OmniBook 5 Flip 14 (14-km0004ns)",
+   "url": "https://cualmeconviene.com/modelo/hp-omnibook-5-flip-14/",
+   "resumen": "Convertible Windows de 14 pulgadas con pantalla táctil, bisagra de 360 grados y batería de 68 Wh.",
+   "para_quien": [
+    "Estudiantes que toman apuntes o subrayan PDF con la pantalla táctil.",
+    "Quien presenta o enseña cosas en reuniones con el equipo en modo tienda.",
+    "Quien quiere un solo aparato que haga de portátil y de tableta con Windows."
+   ],
+   "para_quien_no": [
+    "Quien prioriza el peso: hay portátiles de 14 pulgadas de menos de 1,2 kg.",
+    "Quien no va a usar la pantalla táctil: pagaría por algo que no aprovecha."
+   ],
+   "conviene_saber": [
+    "La ficha de HP no incluye lápiz; si lo quieres, comprueba la compatibilidad antes de comprar uno.",
+    "Frente al HP OmniBook X Flip, este pesa más pero tiene más batería (68 frente a 59 Wh) y la mitad de almacenamiento."
+   ],
+   "fuente": {
+    "nombre": "ficha de HP en Open Icecat",
+    "url": "https://icecat.biz/es/search?keyword=DZ3G9EA"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "asin": "B0H2W7XC72",
+     "ref": "DZ3G9EA",
+     "cpu": "Intel Core Ultra 5 322",
+     "ram": "16 GB",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "14\" 1920x1200 táctil, 300 nits",
+     "grafica": "Intel integrada",
+     "bateria": "68 Wh",
+     "peso": "1,65 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español",
+     "cargador": "No incluido (ficha del fabricante; HP indica 65 W)",
+     "franja_presupuesto": "entre 800 € y 1.000 €",
+     "amazon": "https://www.amazon.es/dp/B0H2W7XC72?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "hp-omnibook-x-flip-14",
+   "nombre": "HP OmniBook X Flip 14",
+   "url": "https://cualmeconviene.com/modelo/hp-omnibook-x-flip-14/",
+   "resumen": "Convertible de 14 pulgadas, 1,4 kg, pantalla táctil de 400 nits y 1 TB. El convertible con Windows más ligero de los que recomendamos.",
+   "para_quien": [
+    "Quien usa la pantalla táctil a diario y quiere que el equipo no pese.",
+    "Quien guarda fotos, vídeo o proyectos en local: trae 1 TB.",
+    "Quien trabaja cerca de ventanas: 400 nits."
+   ],
+   "para_quien_no": [
+    "Quien busca el convertible de menor presupuesto: el HP Chromebook x360 costaba mucho menos en nuestra revisión, si te basta ChromeOS.",
+    "Quien necesita gráfica dedicada."
+   ],
+   "conviene_saber": [
+    "Su batería (59 Wh) es algo menor que la del OmniBook 5 Flip (68 Wh), a cambio de 250 g menos."
+   ],
+   "fuente": {
+    "nombre": "ficha de HP en Open Icecat",
+    "url": "https://icecat.biz/es/search?keyword=885981563542"
+   },
+   "notas_datos": "El modelo de procesador sale del anuncio de Amazon: la ficha de HP no lo detalla.",
+   "versiones": [
+    {
+     "asin": "B0HCXMM1RD",
+     "ref": "E69BQEA",
+     "cpu": "AMD Ryzen AI 5 430 (según Amazon)",
+     "ram": "16 GB",
+     "almacenamiento": "1 TB SSD",
+     "pantalla": "14\" 1920x1200 táctil, 400 nits",
+     "grafica": "AMD integrada",
+     "bateria": "59 Wh",
+     "peso": "1,4 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español",
+     "cargador": "No incluido (ficha del fabricante; HP indica 65 W)",
+     "franja_presupuesto": "entre 1.000 € y 1.200 €",
+     "amazon": "https://www.amazon.es/dp/B0HCXMM1RD?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "lenovo-ideapad-slim-3-15iwc11",
+   "nombre": "Lenovo IdeaPad Slim 3 15IWC11",
+   "url": "https://cualmeconviene.com/modelo/lenovo-ideapad-slim-3-15iwc11/",
+   "resumen": "Portátil de 15,3 pulgadas de 2026 con 16 GB ampliables, pantalla IPS de 400 nits y 1,59 kg. Un todoterreno para estudiar y trabajar.",
+   "para_quien": [
+    "Universitarios y estudiantes de bachillerato que necesitan Windows y Office.",
+    "Teletrabajo con navegador, hojas de cálculo y videollamadas.",
+    "Quien quiere que el portátil le dure: 16 GB en un módulo, ampliable hasta 32 GB según Lenovo."
+   ],
+   "para_quien_no": [
+    "Quien juega o edita vídeo con frecuencia: no tiene gráfica dedicada.",
+    "Quien escribe de noche: el teclado no está retroiluminado.",
+    "Quien no sabe instalar Windows y mira la versión sin sistema: le conviene la que lo trae."
+   ],
+   "conviene_saber": [
+    "La versión sin sistema operativo es la misma máquina; la diferencia es la licencia de Windows, que hay que comprar aparte.",
+    "No confundirlo con los IdeaPad Slim 3 15AMN8 y 15ABR8, más baratos pero con pantalla TN de 250 nits y 8 GB soldados."
+   ],
+   "fuente": {
+    "nombre": "Lenovo PSREF",
+    "url": "https://psref.lenovo.com/Detail/IdeaPad/IdeaPad_Slim_3_15IWC11?M=83RR00FESP"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "nombre": "con Windows",
+     "asin": "B0H8YRFL38",
+     "ref": "83RR00FESP",
+     "cpu": "Intel Core 5 320 (6 núcleos)",
+     "ram": "16 GB DDR5-5600 (un módulo, ampliable)",
+     "almacenamiento": "512 GB SSD PCIe 4.0",
+     "pantalla": "15,3\" 1920x1200 IPS, 400 nits, antirreflejo",
+     "grafica": "Intel integrada",
+     "bateria": "50 Wh",
+     "peso": "1,59 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español, sin retroiluminación",
+     "cargador": "No incluido (ficha del fabricante)",
+     "franja_presupuesto": "entre 500 € y 700 €",
+     "amazon": "https://www.amazon.es/dp/B0H8YRFL38?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "sin sistema operativo",
+     "asin": "B0HBXLHWKC",
+     "ref": "83RR00FDSP",
+     "cpu": "Intel Core 5 320 (6 núcleos)",
+     "ram": "16 GB DDR5-5600 (un módulo, ampliable)",
+     "almacenamiento": "512 GB SSD PCIe 4.0",
+     "pantalla": "15,3\" 1920x1200 IPS, 400 nits, antirreflejo",
+     "grafica": "Intel integrada",
+     "bateria": "50 Wh",
+     "peso": "1,59 kg",
+     "so": "Sin sistema operativo",
+     "teclado": "Español, sin retroiluminación",
+     "cargador": "No incluido (ficha del fabricante)",
+     "franja_presupuesto": "entre 500 € y 700 €",
+     "amazon": "https://www.amazon.es/dp/B0HBXLHWKC?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "lenovo-ideapad-slim-3-15amn8",
+   "nombre": "Lenovo IdeaPad Slim 3 15AMN8",
+   "url": "https://cualmeconviene.com/modelo/lenovo-ideapad-slim-3-15amn8/",
+   "resumen": "Portátil Windows de 15,6 pulgadas de entrada con 512 GB y Windows 11. Cumple para ofimática, pero su pantalla TN de 250 nits es su punto débil.",
+   "para_quien": [
+    "Quien necesita Windows sí o sí con el menor presupuesto posible.",
+    "Uso ligero: navegador, correo, Office y videollamadas puntuales."
+   ],
+   "para_quien_no": [
+    "Quien pasa muchas horas delante de la pantalla: es TN de 250 nits, con colores y ángulos de visión pobres.",
+    "Quien quiere que dure muchos años: 8 GB soldados, no ampliables.",
+    "Quien puede subir de presupuesto: el IdeaPad Slim 3 15IWC11 mejora pantalla y memoria."
+   ],
+   "conviene_saber": [
+    "El procesador AMD Ryzen 5 40 tiene 4 núcleos; da para ofimática, no para tareas pesadas.",
+    "Si te basta un navegador, un Chromebook de la misma franja de precio tiene mejor pantalla."
+   ],
+   "fuente": {
+    "nombre": "ficha de Lenovo en Open Icecat",
+    "url": "https://icecat.biz/es/search?keyword=82XQ021QSP"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "asin": "B0HN5TDC4J",
+     "ref": "82XQ021QSP",
+     "cpu": "AMD Ryzen 5 40 (4 núcleos)",
+     "ram": "8 GB LPDDR5 soldada",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "15,6\" Full HD TN, 250 nits",
+     "grafica": "AMD integrada",
+     "bateria": "47 Wh",
+     "peso": "1,62 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español, sin retroiluminación",
+     "cargador": "No incluido (ficha del fabricante)",
+     "franja_presupuesto": "entre 300 € y 500 €",
+     "amazon": "https://www.amazon.es/dp/B0HN5TDC4J?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "lenovo-ideapad-slim-3-15abr8",
+   "nombre": "Lenovo IdeaPad Slim 3 15ABR8",
+   "url": "https://cualmeconviene.com/modelo/lenovo-ideapad-slim-3-15abr8/",
+   "resumen": "Portátil de 15,6 pulgadas sin sistema operativo, con Ryzen 5 de 6 núcleos y 512 GB. Para quien tiene licencia de Windows o usa Linux.",
+   "para_quien": [
+    "Quien ya tiene una licencia de Windows o va a instalar Linux.",
+    "Quien necesita algo más de procesador que en los portátiles de entrada, con poco dinero."
+   ],
+   "para_quien_no": [
+    "Quien espera encenderlo y usarlo: hay que instalar el sistema operativo.",
+    "Quien cuida la vista o trabaja muchas horas: pantalla TN de 250 nits.",
+    "Quien quiere ampliar memoria: 8 GB soldados."
+   ],
+   "conviene_saber": [
+    "El Ryzen 5 5625U es de 2022: rinde bien en ofimática, pero no es actual.",
+    "Si necesitas Windows instalado, el IdeaPad Slim 3 15AMN8 lo trae de serie en la misma gama."
+   ],
+   "fuente": {
+    "nombre": "ficha de Lenovo en Open Icecat",
+    "url": "https://icecat.biz/es/search?keyword=82XM01B6SP"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "asin": "B0H8YZXP2F",
+     "ref": "82XM01B6SP",
+     "cpu": "AMD Ryzen 5 5625U (6 núcleos)",
+     "ram": "8 GB DDR4 soldada",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "15,6\" Full HD TN, 250 nits",
+     "grafica": "AMD integrada",
+     "bateria": "47 Wh",
+     "peso": "1,62 kg",
+     "so": "Sin sistema operativo",
+     "teclado": "Español, sin retroiluminación",
+     "cargador": "No incluido (ficha del fabricante)",
+     "franja_presupuesto": "entre 300 € y 500 €",
+     "amazon": "https://www.amazon.es/dp/B0H8YZXP2F?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "lenovo-yoga-slim-7-14akp11",
+   "nombre": "Lenovo Yoga Slim 7 14AKP11",
+   "url": "https://cualmeconviene.com/modelo/lenovo-yoga-slim-7-14akp11/",
+   "resumen": "Ultraligero Windows de 14 pulgadas: 1,15 kg, batería de 70 Wh y pantalla OLED con cobertura DCI-P3 completa.",
+   "para_quien": [
+    "Quien viaja o va cada día a clase u oficina con el portátil a cuestas.",
+    "Quien edita fotos o ve mucho contenido y aprecia una pantalla OLED.",
+    "Quien escribe a menudo con poca luz: teclado retroiluminado."
+   ],
+   "para_quien_no": [
+    "Quien quiere pantalla táctil o convertible: no lo es.",
+    "Quien necesita más de 16 GB: la memoria va soldada y no se amplía.",
+    "Quien juega a títulos exigentes: gráfica integrada."
+   ],
+   "conviene_saber": [
+    "Entre sus dos versiones solo cambia el almacenamiento, 1 o 2 TB.",
+    "Las pantallas OLED pueden marcar imágenes fijas muy prolongadas; conviene no dejar elementos estáticos al máximo brillo durante horas."
+   ],
+   "fuente": {
+    "nombre": "Lenovo PSREF",
+    "url": "https://psref.lenovo.com/Detail/Yoga/Yoga_Slim_7_14AKP11?M=83QS005RSP"
+   },
+   "notas_datos": "El anuncio de Amazon de la versión 83QS005RSP dice 512 GB en el título; la ficha de Lenovo y la ficha técnica del propio anuncio indican 1 TB.",
+   "versiones": [
+    {
+     "nombre": "1 TB",
+     "asin": "B0H8YW4V6B",
+     "ref": "83QS005RSP",
+     "cpu": "AMD Ryzen AI 7 445 (6 núcleos)",
+     "ram": "16 GB LPDDR5X-8000 soldada",
+     "almacenamiento": "1 TB SSD PCIe 4.0",
+     "pantalla": "14\" 1920x1200 OLED, 400 nits (600 en pico), 100 % DCI-P3, no táctil",
+     "grafica": "AMD Radeon 840M integrada",
+     "bateria": "70 Wh",
+     "peso": "1,15 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español, retroiluminado",
+     "cargador": "No incluido (ficha del fabricante)",
+     "franja_presupuesto": "entre 1.000 € y 1.200 €",
+     "amazon": "https://www.amazon.es/dp/B0H8YW4V6B?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "2 TB",
+     "asin": "B0HN5Z8FY7",
+     "ref": "83QS0080SP",
+     "cpu": "AMD Ryzen AI 7 445 (6 núcleos)",
+     "ram": "16 GB LPDDR5X-8000 soldada",
+     "almacenamiento": "2 TB SSD PCIe 4.0",
+     "pantalla": "14\" 1920x1200 OLED, 400 nits (600 en pico), 100 % DCI-P3, no táctil",
+     "grafica": "AMD Radeon 840M integrada",
+     "bateria": "70 Wh",
+     "peso": "1,15 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español, retroiluminado",
+     "cargador": "No incluido (ficha del fabricante)",
+     "franja_presupuesto": "entre 1.200 € y 1.500 €",
+     "amazon": "https://www.amazon.es/dp/B0HN5Z8FY7?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "lenovo-loq-15ahp9",
+   "nombre": "Lenovo LOQ 15AHP9",
+   "url": "https://cualmeconviene.com/modelo/lenovo-loq-15ahp9/",
+   "resumen": "Portátil gaming de entrada con RTX 3050 de 6 GB y pantalla de 144 Hz. Llega sin Windows.",
+   "para_quien": [
+    "Quien quiere empezar a jugar en 1080p a títulos populares sin gastar mucho.",
+    "Estudiantes que combinan clase y juegos ligeros o competitivos."
+   ],
+   "para_quien_no": [
+    "Quien quiere jugar a los últimos títulos con calidad alta: la RTX 3050 se queda corta.",
+    "Quien no quiere instalar Windows: viene sin sistema operativo.",
+    "Quien lo va a mover a diario: 2,38 kg."
+   ],
+   "conviene_saber": [
+    "El Acer Nitro V 15 y el LOQ Essential montan RTX 5050, de la generación actual.",
+    "La memoria va en un módulo y se puede ampliar."
+   ],
+   "fuente": {
+    "nombre": "Lenovo PSREF",
+    "url": "https://psref.lenovo.com/Detail/LOQ/LOQ_15AHP9?M=83DX00FHSP"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "asin": "B0HBXCF2HS",
+     "ref": "83DX00FHSP",
+     "cpu": "AMD Ryzen 7 7445HS (6 núcleos)",
+     "ram": "16 GB DDR5-5600 (un módulo, ampliable)",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "15,6\" Full HD IPS, 144 Hz, 300 nits, 100 % sRGB, G-SYNC",
+     "grafica": "NVIDIA GeForce RTX 3050 6 GB (95 W)",
+     "bateria": "60 Wh",
+     "peso": "2,38 kg",
+     "so": "Sin sistema operativo",
+     "teclado": "Español, retroiluminado blanco",
+     "cargador": "Incluido, 170 W (ficha del fabricante)",
+     "franja_presupuesto": "entre 800 € y 1.000 €",
+     "amazon": "https://www.amazon.es/dp/B0HBXCF2HS?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "lenovo-loq-essential-15irx11",
+   "nombre": "Lenovo LOQ Essential 15IRX11",
+   "url": "https://cualmeconviene.com/modelo/lenovo-loq-essential-15irx11/",
+   "resumen": "Gaming con RTX 5050, procesador de 14 núcleos y Windows 11 de serie. Una de las opciones gaming completas de menos presupuesto.",
+   "para_quien": [
+    "Quien quiere jugar en 1080p con una gráfica actual y encenderlo con Windows ya instalado.",
+    "Quien también usa el portátil para programar o tareas que aprovechan muchos núcleos."
+   ],
+   "para_quien_no": [
+    "Quien busca el máximo rendimiento gráfico por euro: la RTX 5050 va limitada a 65 W.",
+    "Quien lo transporta a menudo: 2,3 kg."
+   ],
+   "conviene_saber": [
+    "Frente al Acer Nitro V 15 (RTX 5050 a 75 W, sin Windows), este trae Windows pero su gráfica tiene menos potencia disponible."
+   ],
+   "fuente": {
+    "nombre": "Lenovo PSREF",
+    "url": "https://psref.lenovo.com/Detail/LOQ/LOQ_Essential_15IRX11?M=83SC006ESP"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "asin": "B0GZKPWVVH",
+     "ref": "83SC006ESP",
+     "cpu": "Intel Core i7-13650HX (14 núcleos)",
+     "ram": "16 GB DDR5-4800",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "15,6\" Full HD IPS, 144 Hz, 300 nits, 100 % sRGB",
+     "grafica": "NVIDIA GeForce RTX 5050 8 GB (65 W)",
+     "bateria": "60 Wh",
+     "peso": "2,3 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español, retroiluminado blanco",
+     "cargador": "Incluido, 135 W (ficha del fabricante)",
+     "franja_presupuesto": "entre 1.000 € y 1.200 €",
+     "amazon": "https://www.amazon.es/dp/B0GZKPWVVH?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "acer-aspire-go-15-ag15-42p",
+   "nombre": "Acer Aspire Go 15 (AG15-42P)",
+   "url": "https://cualmeconviene.com/modelo/acer-aspire-go-15-ag15-42p/",
+   "resumen": "Portátil de 15,6 pulgadas con Ryzen 7 de 8 núcleos, 16 GB, 512 GB y Windows 11, a cambio de una pantalla TN.",
+   "para_quien": [
+    "Estudiantes y familias que quieren 16 GB y Windows sin subir de gama.",
+    "Quien trabaja con muchas pestañas, hojas de cálculo grandes y videollamadas a la vez."
+   ],
+   "para_quien_no": [
+    "Quien quiere el portátil más ligero: 1,78 kg.",
+    "Quien juega: gráfica integrada.",
+    "Quien pasa muchas horas delante de la pantalla: es TN, con colores y ángulos de visión pobres."
+   ],
+   "conviene_saber": [
+    "Su pantalla es TN; si la pantalla importa, el IdeaPad Slim 3 15IWC11 lleva IPS de 400 nits.",
+    "La memoria se puede ampliar hasta 32 GB, según Acer."
+   ],
+   "fuente": {
+    "nombre": "ficha de Acer en Open Icecat",
+    "url": "https://icecat.biz/es/search?keyword=NX.J7WEB.05H"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "asin": "B089GTKJBH",
+     "ref": "NX.J7WEB.05H",
+     "cpu": "AMD Ryzen 7 5825U (8 núcleos)",
+     "ram": "16 GB",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "15,6\" Full HD (1920x1080) TN",
+     "grafica": "AMD integrada",
+     "bateria": "53 Wh",
+     "peso": "1,78 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español",
+     "cargador": "No incluido (anuncio de Amazon.es)",
+     "franja_presupuesto": "entre 500 € y 700 €",
+     "amazon": "https://www.amazon.es/dp/B089GTKJBH?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "acer-nitro-v-15-anv15-52",
+   "nombre": "Acer Nitro V 15 (ANV15-52-72QE)",
+   "url": "https://cualmeconviene.com/modelo/acer-nitro-v-15-anv15-52/",
+   "resumen": "Gaming con RTX 5050 a 75 W y pantalla de 165 Hz en 2,11 kg. Llega sin Windows.",
+   "para_quien": [
+    "Quien quiere jugar en 1080p con una gráfica RTX 50 gastando lo mínimo.",
+    "Quien ya tiene licencia de Windows o sabe instalarlo."
+   ],
+   "para_quien_no": [
+    "Quien quiere encenderlo y jugar: viene con DOS y hay que instalar Windows.",
+    "Quien edita fotos con precisión de color: la pantalla cubre el 45 % NTSC."
+   ],
+   "conviene_saber": [
+    "Su RTX 5050 dispone de más potencia (75 W) que la del LOQ Essential (65 W).",
+    "Acer vende otra versión con RTX 5060 (NH.QZ8EB.001) que aún no hemos podido verificar con el fabricante."
+   ],
+   "fuente": {
+    "nombre": "Acer España",
+    "url": "https://www.acer.com/es-es/laptops/nitro/nitro-v-15/pdp/NH.QZ7EB.001"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "asin": "B0F191D3C9",
+     "ref": "NH.QZ7EB.001",
+     "cpu": "Intel Core i7-13620H (10 núcleos)",
+     "ram": "16 GB DDR4",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "15,6\" Full HD IPS, 165 Hz, 45 % NTSC",
+     "grafica": "NVIDIA GeForce RTX 5050 8 GB (hasta 75 W)",
+     "bateria": "",
+     "peso": "2,11 kg",
+     "so": "Sin Windows (DOS)",
+     "teclado": "Español",
+     "cargador": "Incluido (anuncio de Amazon.es)",
+     "franja_presupuesto": "entre 800 € y 1.000 €",
+     "amazon": "https://www.amazon.es/dp/B0F191D3C9?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "msi-cyborg-15-a13ve",
+   "nombre": "MSI Cyborg 15 A13VE",
+   "url": "https://cualmeconviene.com/modelo/msi-cyborg-15-a13ve/",
+   "resumen": "Gaming de 15,6 pulgadas con RTX 4050 por debajo de 2 kg. Sin Windows y vendido por un tercero en Amazon.",
+   "para_quien": [
+    "Quien quiere jugar y llevarse el portátil a menudo.",
+    "Quien tiene licencia de Windows."
+   ],
+   "para_quien_no": [
+    "Quien prefiere comprar a Amazon directamente por devoluciones y garantía: aquí el vendedor es otro.",
+    "Quien no quiere arriesgarse a instalar Windows: la ficha de MSI indica FreeDOS, aunque el anuncio diga Windows."
+   ],
+   "conviene_saber": [
+    "La RTX 4050 es de la generación anterior a las RTX 50 que llevan el Acer Nitro V 15 y el LOQ Essential."
+   ],
+   "fuente": {
+    "nombre": "ficha de MSI en Open Icecat",
+    "url": "https://icecat.biz/es/search?keyword=A13VE-841XES"
+   },
+   "notas_datos": "En Amazon.es lo vende un vendedor externo, no Amazon. El anuncio de Amazon indica Windows; la ficha del fabricante indica FreeDOS. Compruébalo en la página antes de comprar.",
+   "versiones": [
+    {
+     "asin": "B0DBHSRY8V",
+     "ref": "A13VE-841XES",
+     "cpu": "Intel Core i7-13620H (10 núcleos)",
+     "ram": "16 GB",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "15,6\" Full HD",
+     "grafica": "NVIDIA GeForce RTX 4050",
+     "bateria": "53,5 Wh",
+     "peso": "1,98 kg",
+     "so": "Sin Windows (FreeDOS)",
+     "teclado": "Español",
+     "cargador": "Incluido (anuncio de Amazon.es)",
+     "franja_presupuesto": "entre 1.000 € y 1.200 €",
+     "amazon": "https://www.amazon.es/dp/B0DBHSRY8V?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "alienware-15-da15260",
+   "nombre": "Alienware 15 (2026, DA15260)",
+   "url": "https://cualmeconviene.com/modelo/alienware-15-da15260/",
+   "resumen": "La entrada a Alienware, la marca gaming de Dell, con pantalla de 165 Hz y tres versiones de RTX 4050 a RTX 5060.",
+   "para_quien": [
+    "Quien quiere un portátil gaming de marca con Windows instalado y teclado en castellano.",
+    "La versión con RTX 5060, para quien quiere margen para juegos exigentes en 1080p."
+   ],
+   "para_quien_no": [
+    "Quien solo mira la gráfica: Acer y Lenovo tienen modelos con la misma RTX 5050 sin el diseño ni la marca Alienware.",
+    "Quien lo moverá a diario: unos 2,2 kg."
+   ],
+   "conviene_saber": [
+    "La versión Core 5 con RTX 4050 tiene una gráfica de la generación anterior; si el presupuesto llega, las versiones con RTX 50 envejecerán mejor."
+   ],
+   "fuente": {
+    "nombre": "Dell España",
+    "url": "https://www.dell.com/es-es/shop/dell-laptops/spd/alienware15da15260"
+   },
+   "notas_datos": "Dell publica los datos de la plataforma Alienware 15 (pantalla, peso, batería base de 54 Wh, teclado en castellano). Procesador, gráfica, memoria y almacenamiento de cada versión salen del anuncio de Amazon. Amazon indica 70 Wh para las versiones Core 7; no lo hemos podido confirmar con Dell.",
+   "versiones": [
+    {
+     "nombre": "Core 5 + RTX 4050",
+     "asin": "B0H7LKT32W",
+     "ref": "1T41M",
+     "cpu": "Intel Core 5 210H",
+     "ram": "16 GB",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "15,3\" 1920x1200, 165 Hz",
+     "grafica": "NVIDIA GeForce RTX 4050",
+     "bateria": "54 Wh",
+     "peso": "2,2 a 2,25 kg",
+     "so": "Windows 11",
+     "teclado": "Español",
+     "cargador": "Incluido (anuncio de Amazon.es)",
+     "franja_presupuesto": "entre 1.200 € y 1.500 €",
+     "amazon": "https://www.amazon.es/dp/B0H7LKT32W?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "Core 7 + RTX 5050",
+     "asin": "B0H2NVMLXS",
+     "ref": "C89C2",
+     "cpu": "Intel Core 7 240H",
+     "ram": "16 GB",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "15,3\" 1920x1200, 165 Hz",
+     "grafica": "NVIDIA GeForce RTX 5050",
+     "bateria": "",
+     "peso": "2,2 a 2,25 kg",
+     "so": "Windows 11",
+     "teclado": "Español",
+     "cargador": "Incluido, 180 W (anuncio de Amazon.es)",
+     "franja_presupuesto": "entre 1.500 € y 2.000 €",
+     "amazon": "https://www.amazon.es/dp/B0H2NVMLXS?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "Core 7 + RTX 5060",
+     "asin": "B0H2P3SB3L",
+     "ref": "8HYDJ",
+     "cpu": "Intel Core 7 240H",
+     "ram": "16 GB",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "15,3\" 1920x1200, 165 Hz",
+     "grafica": "NVIDIA GeForce RTX 5060",
+     "bateria": "",
+     "peso": "2,2 a 2,25 kg",
+     "so": "Windows 11",
+     "teclado": "Español",
+     "cargador": "Incluido, 180 W (anuncio de Amazon.es)",
+     "franja_presupuesto": "entre 1.500 € y 2.000 €",
+     "amazon": "https://www.amazon.es/dp/B0H2P3SB3L?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "asus-rog-strix-g18-g815",
+   "nombre": "ASUS ROG Strix G18 (G815)",
+   "url": "https://cualmeconviene.com/modelo/asus-rog-strix-g18-g815/",
+   "resumen": "Portátil gaming de 18 pulgadas con Core Ultra 9 y RTX 5070 o 5070 Ti. Pensado para usar en la mesa como sustituto de un sobremesa.",
+   "para_quien": [
+    "Quien quiere jugar en 1440p con calidad alta y usa el portátil casi siempre en la misma mesa.",
+    "Creadores que editan vídeo y necesitan una gráfica potente y pantalla grande."
+   ],
+   "para_quien_no": [
+    "Quien se lo va a llevar: 3,2 kg más el cargador.",
+    "Quien no quiere instalar Windows.",
+    "Quien necesita más de 16 GB para trabajo profesional."
+   ],
+   "conviene_saber": [
+    "Entre sus dos versiones cambia la gráfica: la 5070 Ti tiene más memoria de vídeo (12 GB frente a 8 GB, según NVIDIA)."
+   ],
+   "fuente": {
+    "nombre": "ficha de ASUS en Open Icecat",
+    "url": "https://icecat.biz/es/search?keyword=90NR0LT1-M00J80"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "nombre": "RTX 5070 Ti (G815LR-TT368)",
+     "asin": "B0H1D5HMTR",
+     "ref": "90NR0LT1-M00J80",
+     "cpu": "Intel Core Ultra 9 290HX Plus",
+     "ram": "16 GB",
+     "almacenamiento": "1 TB SSD",
+     "pantalla": "18\" 2560x1600, 500 nits",
+     "grafica": "NVIDIA GeForce RTX 5070 Ti",
+     "bateria": "90 Wh",
+     "peso": "3,2 kg",
+     "so": "Sin sistema operativo",
+     "teclado": "Español",
+     "cargador": "Incluido, 280 W (ficha del fabricante)",
+     "franja_presupuesto": "entre 2.000 € y 3.000 €",
+     "amazon": "https://www.amazon.es/dp/B0H1D5HMTR?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "RTX 5070 (G815LP-TT216)",
+     "asin": "B0H5L23Z5Q",
+     "ref": "90NR0LK1-M00AT0",
+     "cpu": "Intel Core Ultra 9 290HX Plus",
+     "ram": "16 GB",
+     "almacenamiento": "1 TB SSD",
+     "pantalla": "18\" 2560x1600, 500 nits",
+     "grafica": "NVIDIA GeForce RTX 5070",
+     "bateria": "90 Wh",
+     "peso": "3,2 kg",
+     "so": "Sin sistema operativo",
+     "teclado": "Español",
+     "cargador": "Incluido, 280 W (ficha del fabricante)",
+     "franja_presupuesto": "entre 2.000 € y 3.000 €",
+     "amazon": "https://www.amazon.es/dp/B0H5L23Z5Q?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "lg-gram-17-17z90tl",
+   "nombre": "LG gram 17 (17Z90TL)",
+   "url": "https://cualmeconviene.com/modelo/lg-gram-17-17z90tl/",
+   "resumen": "Pantalla de 17 pulgadas en 1,39 kg, con 32 GB y batería de 77 Wh. El portátil grande que se puede llevar a todas partes.",
+   "para_quien": [
+    "Quien quiere una pantalla grande para trabajar con dos documentos a la vez y también moverse con el portátil.",
+    "Profesionales que trabajan muchas horas fuera de la oficina."
+   ],
+   "para_quien_no": [
+    "Quien juega: gráfica integrada.",
+    "Quien quiere una pantalla muy luminosa: 350 nits."
+   ],
+   "conviene_saber": [
+    "Las dos versiones comparten equipo; cambian almacenamiento (1 TB o 512 GB) y que la segunda llega sin Windows."
+   ],
+   "fuente": {
+    "nombre": "LG España",
+    "url": "https://www.lg.com/es/laptops/gram/17z90tl-g-au88b/"
+   },
+   "notas_datos": "La versión 17ZD90TL se verificó con la ficha de LG en Open Icecat, que indica cargador incluido en la 17Z90TL y no en la 17ZD90TL. Amazon atribuye un Core Ultra 9 a esa versión; LG indica Core Ultra 7 258V. El anuncio de Amazon de esa versión indica Windows 11 Home; la ficha de LG indica FreeDOS. Compruébalo en la página antes de comprar.",
+   "versiones": [
+    {
+     "nombre": "1 TB con Windows",
+     "asin": "B0HCW4HSR5",
+     "ref": "17Z90TL-G.AU88B",
+     "cpu": "Intel Core Ultra 7 258V",
+     "ram": "32 GB LPDDR5X",
+     "almacenamiento": "1 TB SSD",
+     "pantalla": "17\" 2560x1600 IPS, 350 nits",
+     "grafica": "Intel Arc integrada",
+     "bateria": "77 Wh",
+     "peso": "1,389 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español",
+     "cargador": "Incluido, 65 W (ficha del fabricante)",
+     "franja_presupuesto": "entre 1.500 € y 2.000 €",
+     "amazon": "https://www.amazon.es/dp/B0HCW4HSR5?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "512 GB sin Windows",
+     "asin": "B0H2FNZ7ZL",
+     "ref": "17ZD90TL-G.AX85BN",
+     "cpu": "Intel Core Ultra 7 258V",
+     "ram": "32 GB LPDDR5X",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "17\" 2560x1600 IPS, 350 nits",
+     "grafica": "Intel Arc integrada",
+     "bateria": "77 Wh",
+     "peso": "1,39 kg",
+     "so": "Sin Windows (FreeDOS)",
+     "teclado": "Español",
+     "cargador": "No incluido (ficha del fabricante)",
+     "franja_presupuesto": "entre 1.200 € y 1.500 €",
+     "amazon": "https://www.amazon.es/dp/B0H2FNZ7ZL?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "apple-macbook-neo",
+   "nombre": "Apple MacBook Neo (13\", A18 Pro)",
+   "url": "https://cualmeconviene.com/modelo/apple-macbook-neo/",
+   "resumen": "El Mac de menor presupuesto de los que recomendamos: chip A18 Pro, pantalla de 13 pulgadas de 500 nits y 1,23 kg. Para estudiar y usar a diario con macOS.",
+   "para_quien": [
+    "Estudiantes y usuarios de iPhone que quieren su primer Mac.",
+    "Quien navega, escribe, hace videollamadas y edita fotos de forma ocasional."
+   ],
+   "para_quien_no": [
+    "Quien edita vídeo o trabaja con programas pesados: 8 GB que no se amplían.",
+    "Quien necesita Windows o juegos de PC."
+   ],
+   "conviene_saber": [
+    "Su batería (36,5 Wh) es menor que la de un MacBook Air; Apple anuncia hasta 16 horas de vídeo en streaming.",
+    "Si el presupuesto llega, el MacBook Air 13\" M5 duplica la memoria (16 GB)."
+   ],
+   "fuente": {
+    "nombre": "Apple España",
+    "url": "https://www.apple.com/es/macbook-neo/specs/"
+   },
+   "notas_datos": "El almacenamiento de 512 GB sale del anuncio de Amazon.es; Apple ofrece el Neo con 256 o 512 GB. Se vende en cuatro colores con distinto ASIN.",
+   "versiones": [
+    {
+     "asin": "B0GR6CC1CZ",
+     "ref": "",
+     "cpu": "Apple A18 Pro (CPU de 6 núcleos, GPU de 5)",
+     "ram": "8 GB unificada",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "13\" Liquid Retina 2408x1506, 500 nits",
+     "grafica": "Integrada (5 núcleos)",
+     "bateria": "36,5 Wh",
+     "peso": "1,23 kg",
+     "so": "macOS",
+     "teclado": "Español (versión vendida por Amazon.es)",
+     "cargador": "Adaptador no incluido (Apple lo vende por separado); incluye cable de carga USB-C de 1,5 m",
+     "franja_presupuesto": "entre 800 € y 1.000 €",
+     "amazon": "https://www.amazon.es/dp/B0GR6CC1CZ?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "apple-macbook-air-13-m5",
+   "nombre": "Apple MacBook Air 13\" (M5, 2026)",
+   "url": "https://cualmeconviene.com/modelo/apple-macbook-air-13-m5/",
+   "resumen": "El portátil para todo de Apple: chip M5, 16 GB de base, pantalla de 500 nits y 1,23 kg.",
+   "para_quien": [
+    "Estudiantes universitarios y profesionales que trabajan con macOS.",
+    "Edición de fotos y vídeo ocasional, programación, ofimática intensa.",
+    "Quien quiere un portátil que dure la jornada fuera de casa: Apple anuncia hasta 18 horas de vídeo en streaming."
+   ],
+   "para_quien_no": [
+    "Quien juega a títulos de PC.",
+    "Quien necesita más de dos pantallas externas o puertos variados sin adaptador."
+   ],
+   "conviene_saber": [
+    "Según Apple, el MacBook Air M5 no lleva ventilador, así que es silencioso.",
+    "La versión base tiene GPU de 8 núcleos; las de 1 TB suben a 10. Para edición de vídeo, mejor estas.",
+    "La memoria no se amplía después: si editas vídeo o usas máquinas virtuales, 24 GB."
+   ],
+   "fuente": {
+    "nombre": "Apple España",
+    "url": "https://www.apple.com/es/macbook-air/specs/"
+   },
+   "notas_datos": "Memoria, almacenamiento y núcleos de GPU de cada versión salen del anuncio de Amazon.es y coinciden con las configuraciones que publica Apple.",
+   "versiones": [
+    {
+     "nombre": "16 GB, 512 GB, GPU de 8 núcleos",
+     "asin": "B0GR1SB84G",
+     "cpu": "Apple M5 (CPU de 10 núcleos, GPU de 8)",
+     "ram": "16 GB unificada",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "13,6\" Liquid Retina 2560x1664, 500 nits",
+     "grafica": "Integrada (8 núcleos)",
+     "bateria": "53,8 Wh",
+     "peso": "1,23 kg",
+     "so": "macOS",
+     "teclado": "Español (versión vendida por Amazon.es)",
+     "cargador": "Adaptador no incluido (Apple lo vende por separado); incluye cable de USB-C a MagSafe 3 de 2 m",
+     "franja_presupuesto": "entre 1.200 € y 1.500 €",
+     "amazon": "https://www.amazon.es/dp/B0GR1SB84G?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "16 GB, 1 TB, GPU de 10 núcleos",
+     "asin": "B0GR1C47GR",
+     "cpu": "Apple M5 (CPU de 10 núcleos, GPU de 10)",
+     "ram": "16 GB unificada",
+     "almacenamiento": "1 TB SSD",
+     "pantalla": "13,6\" Liquid Retina 2560x1664, 500 nits",
+     "grafica": "Integrada (10 núcleos)",
+     "bateria": "53,8 Wh",
+     "peso": "1,23 kg",
+     "so": "macOS",
+     "teclado": "Español (versión vendida por Amazon.es)",
+     "cargador": "Adaptador no incluido (Apple lo vende por separado); incluye cable de USB-C a MagSafe 3 de 2 m",
+     "franja_presupuesto": "entre 1.200 € y 1.500 €",
+     "amazon": "https://www.amazon.es/dp/B0GR1C47GR?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "24 GB, 1 TB, GPU de 10 núcleos",
+     "asin": "B0GR1P24TX",
+     "cpu": "Apple M5 (CPU de 10 núcleos, GPU de 10)",
+     "ram": "24 GB unificada",
+     "almacenamiento": "1 TB SSD",
+     "pantalla": "13,6\" Liquid Retina 2560x1664, 500 nits",
+     "grafica": "Integrada (10 núcleos)",
+     "bateria": "53,8 Wh",
+     "peso": "1,23 kg",
+     "so": "macOS",
+     "teclado": "Español (versión vendida por Amazon.es)",
+     "cargador": "Adaptador no incluido (Apple lo vende por separado); incluye cable de USB-C a MagSafe 3 de 2 m",
+     "franja_presupuesto": "entre 1.500 € y 2.000 €",
+     "amazon": "https://www.amazon.es/dp/B0GR1P24TX?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "apple-macbook-air-15-m5",
+   "nombre": "Apple MacBook Air 15\" (M5, 2026)",
+   "url": "https://cualmeconviene.com/modelo/apple-macbook-air-15-m5/",
+   "resumen": "La versión de 15,3 pulgadas del MacBook Air M5, con batería de 66,5 Wh y GPU de 10 núcleos de serie.",
+   "para_quien": [
+    "Quien quiere más espacio de pantalla en macOS sin irse a un MacBook Pro.",
+    "Quien trabaja con hojas de cálculo grandes o dos ventanas a la vez."
+   ],
+   "para_quien_no": [
+    "Quien prioriza la portabilidad: el de 13 pulgadas es más manejable.",
+    "Quien edita vídeo profesional a diario: un MacBook Pro tiene ventilador y más memoria."
+   ],
+   "conviene_saber": [
+    "Según Apple, el MacBook Air M5 no lleva ventilador, así que es silencioso.",
+    "A diferencia del de 13, la GPU es de 10 núcleos en todas las versiones.",
+    "Apple anuncia hasta 18 horas de vídeo en streaming, igual que el de 13 pulgadas."
+   ],
+   "fuente": {
+    "nombre": "Apple (soporte, especificaciones)",
+    "url": "https://support.apple.com/es-es/126321"
+   },
+   "notas_datos": "Apple indica que el peso varía según la configuración y el proceso de fabricación.",
+   "versiones": [
+    {
+     "nombre": "16 GB, 512 GB",
+     "asin": "B0GR1QGFN5",
+     "cpu": "Apple M5 (CPU de 10 núcleos, GPU de 10)",
+     "ram": "16 GB unificada",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "15,3\" Liquid Retina 2880x1864, 500 nits",
+     "grafica": "Integrada (10 núcleos)",
+     "bateria": "66,5 Wh",
+     "peso": "1,51 kg",
+     "so": "macOS",
+     "teclado": "Español (versión vendida por Amazon.es)",
+     "cargador": "Adaptador no incluido (Apple lo vende por separado); incluye cable de USB-C a MagSafe 3 de 2 m",
+     "franja_presupuesto": "entre 1.500 € y 2.000 €",
+     "amazon": "https://www.amazon.es/dp/B0GR1QGFN5?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "16 GB, 1 TB",
+     "asin": "B0GR1SKVSG",
+     "cpu": "Apple M5 (CPU de 10 núcleos, GPU de 10)",
+     "ram": "16 GB unificada",
+     "almacenamiento": "1 TB SSD",
+     "pantalla": "15,3\" Liquid Retina 2880x1864, 500 nits",
+     "grafica": "Integrada (10 núcleos)",
+     "bateria": "66,5 Wh",
+     "peso": "1,51 kg",
+     "so": "macOS",
+     "teclado": "Español (versión vendida por Amazon.es)",
+     "cargador": "Adaptador no incluido (Apple lo vende por separado); incluye cable de USB-C a MagSafe 3 de 2 m",
+     "franja_presupuesto": "entre 2.000 € y 3.000 €",
+     "amazon": "https://www.amazon.es/dp/B0GR1SKVSG?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "asus-zenbook-14-oled-ux3480qa",
+   "nombre": "ASUS Zenbook 14 OLED (UX3480QA)",
+   "url": "https://cualmeconviene.com/modelo/asus-zenbook-14-oled-ux3480qa/",
+   "resumen": "Ultraligero Windows de 14 pulgadas: 1,1 kg, pantalla OLED y 16 GB. Su punto débil es el almacenamiento, 256 GB.",
+   "para_quien": [
+    "Estudiantes y profesionales que cargan con el portátil todo el día.",
+    "Quien trabaja en la nube (Google Drive, OneDrive) y no necesita mucho espacio en el equipo.",
+    "Quien quiere pantalla OLED en un Windows ligero."
+   ],
+   "para_quien_no": [
+    "Quien guarda fotos, vídeo o muchos proyectos en local: 256 GB se llenan pronto.",
+    "Quien depende de un programa concreto o de un juego con sistema antitrampas que no funcione en ARM.",
+    "Quien juega: gráfica integrada."
+   ],
+   "conviene_saber": [
+    "La memoria es de 16 GB y no se amplía, según la ficha de ASUS.",
+    "Antes de comprarlo, comprueba que tus programas funcionan en Windows sobre ARM; la mayoría de navegadores y aplicaciones de oficina sí lo hacen.",
+    "Frente al Lenovo Yoga Slim 7 (1,15 kg), pesa algo menos pero tiene menos batería (50 frente a 70 Wh) y menos almacenamiento."
+   ],
+   "fuente": {
+    "nombre": "ficha de ASUS en Open Icecat",
+    "url": "https://icecat.biz/es/search?keyword=90NB19K2-M00H90"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "asin": "B09CDQ4BQL",
+     "ref": "90NB19K2-M00H90",
+     "cpu": "Qualcomm Snapdragon X (X1-26-100, 8 núcleos)",
+     "ram": "16 GB LPDDR5X (no ampliable)",
+     "almacenamiento": "256 GB SSD",
+     "pantalla": "14\" 1920x1200 OLED, 300 nits, brillante, no táctil",
+     "grafica": "Qualcomm Adreno integrada",
+     "bateria": "50 Wh",
+     "peso": "1,1 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español",
+     "cargador": "No incluido (ficha del fabricante; ASUS indica 68 W)",
+     "franja_presupuesto": "entre 700 € y 800 €",
+     "amazon": "https://www.amazon.es/dp/B09CDQ4BQL?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "hp-omnibook-5-14-oled",
+   "nombre": "HP OmniBook 5 14 OLED (14-he0000nsx)",
+   "url": "https://cualmeconviene.com/modelo/hp-omnibook-5-14-oled/",
+   "resumen": "Portátil Windows de 14 pulgadas con pantalla OLED, 16 GB, 512 GB y batería de 59 Wh en 1,29 kg.",
+   "para_quien": [
+    "Estudiantes que se mueven con el portátil y quieren buena pantalla para leer y ver vídeo.",
+    "Quien trabaja con navegador, Office y videollamadas y quiere un equipo ligero.",
+    "Quien escribe a menudo con poca luz: teclado retroiluminado."
+   ],
+   "para_quien_no": [
+    "Quien depende de un programa concreto o de un juego con sistema antitrampas que no funcione en ARM.",
+    "Quien quiere ampliar la memoria más adelante: 16 GB que no se amplían.",
+    "Quien juega: gráfica integrada."
+   ],
+   "conviene_saber": [
+    "Antes de comprarlo, comprueba que tus programas funcionan en Windows sobre ARM.",
+    "Las pantallas OLED pueden marcar imágenes fijas muy prolongadas; conviene no dejar elementos estáticos al máximo brillo durante horas."
+   ],
+   "fuente": {
+    "nombre": "ficha de HP en Open Icecat",
+    "url": "https://icecat.biz/es/search?keyword=D8PZ1EA"
+   },
+   "notas_datos": "La ficha de HP no indica el idioma del teclado; la referencia es la de España (14-he0000nsx) y el anuncio de Amazon.es indica QWERTY español.",
+   "versiones": [
+    {
+     "asin": "B0GYQ9SJT7",
+     "ref": "D8PZ1EA",
+     "cpu": "Qualcomm Snapdragon X (X1-26-100, 8 núcleos)",
+     "ram": "16 GB LPDDR5X (no ampliable)",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "14\" 1920x1200 OLED, 300 nits, brillante, no táctil",
+     "grafica": "Qualcomm Adreno integrada",
+     "bateria": "59 Wh",
+     "peso": "1,29 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español, retroiluminado",
+     "cargador": "No incluido (ficha del fabricante; HP indica 65 W)",
+     "franja_presupuesto": "entre 700 € y 800 €",
+     "amazon": "https://www.amazon.es/dp/B0GYQ9SJT7?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "asus-vivobook-14-f1407qa",
+   "nombre": "ASUS Vivobook 14 (F1407QA-LY106W)",
+   "url": "https://cualmeconviene.com/modelo/asus-vivobook-14-f1407qa/",
+   "resumen": "Portátil Windows de 14 pulgadas con Snapdragon X, 16 GB y 512 GB en 1,49 kg. La versión sencilla de la gama de ASUS.",
+   "para_quien": [
+    "Estudiantes que necesitan Windows, 16 GB y 512 GB en un portátil de 14 pulgadas.",
+    "Uso de clase y oficina: navegador, Office, correo y videollamadas."
+   ],
+   "para_quien_no": [
+    "Quien da prioridad a la pantalla: el HP OmniBook 5 14 lleva OLED.",
+    "Quien depende de un programa concreto que no tenga versión para ARM.",
+    "Quien juega: gráfica integrada."
+   ],
+   "conviene_saber": [
+    "Pesa 1,49 kg, algo más que el HP OmniBook 3 14 (1,42 kg), que lleva el mismo procesador.",
+    "Antes de comprarlo, comprueba que tus programas funcionan en Windows sobre ARM."
+   ],
+   "fuente": {
+    "nombre": "ficha de ASUS en Open Icecat",
+    "url": "https://icecat.biz/es/search?keyword=90NB1603-M00A70"
+   },
+   "notas_datos": "La ficha de ASUS no indica el tipo de panel de la pantalla.",
+   "versiones": [
+    {
+     "asin": "B09B1TSWQY",
+     "ref": "90NB1603-M00A70",
+     "cpu": "Qualcomm Snapdragon X (X1-26-100, 8 núcleos)",
+     "ram": "16 GB LPDDR5X (no ampliable)",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "14\" 1920x1200, 300 nits, antirreflejo, no táctil",
+     "grafica": "Qualcomm Adreno integrada",
+     "bateria": "50 Wh",
+     "peso": "1,49 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español",
+     "cargador": "No incluido (ficha del fabricante)",
+     "franja_presupuesto": "entre 500 € y 700 €",
+     "amazon": "https://www.amazon.es/dp/B09B1TSWQY?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "lenovo-ideapad-slim-3-15irh10",
+   "nombre": "Lenovo IdeaPad Slim 3 15IRH10",
+   "url": "https://cualmeconviene.com/modelo/lenovo-ideapad-slim-3-15irh10/",
+   "resumen": "Portátil de 15,3 pulgadas con Core i5-13420H de 8 núcleos, 16 GB y 512 GB en 1,59 kg. Llega sin Windows y sin cargador.",
+   "para_quien": [
+    "Quien quiere un portátil de 15 pulgadas con procesador de 8 núcleos y ya tiene licencia de Windows o va a usar Linux.",
+    "Estudiantes que tienen abiertas muchas pestañas y una videollamada a la vez.",
+    "Quien valora poder añadir un segundo SSD más adelante."
+   ],
+   "para_quien_no": [
+    "Quien quiere encenderlo y empezar: llega sin Windows y sin cargador.",
+    "Quien trabaja con fotos o vídeo: la pantalla cubre el 45 % NTSC, colores limitados.",
+    "Quien escribe a oscuras: el teclado no tiene retroiluminación.",
+    "Quien necesitará más de 16 GB: es el máximo que admite."
+   ],
+   "conviene_saber": [
+    "Lenovo indica una sola ranura de memoria con 16 GB instalados y 16 GB como máximo: no se puede ampliar.",
+    "Tiene dos ranuras M.2, así que se puede añadir un segundo SSD.",
+    "Carga por USB-C (entre 45 y 65 W): sirve un cargador USB-C de portátil que ya tengas.",
+    "Lleva cámara Full HD con infrarrojos para Windows Hello y tapa física de privacidad."
+   ],
+   "fuente": {
+    "nombre": "Lenovo PSREF",
+    "url": "https://psref.lenovo.com/Detail/IdeaPad/IdeaPad_Slim_3_15IRH10?M=83K1015USP"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "asin": "B0GZHWG8WL",
+     "ref": "83K1015USP",
+     "cpu": "Intel Core i5-13420H (8 núcleos, hasta 4,6 GHz)",
+     "ram": "16 GB DDR5-4800 (una ranura, máximo 16 GB)",
+     "almacenamiento": "512 GB SSD PCIe 4.0 (con hueco para un segundo SSD)",
+     "pantalla": "15,3\" 1920x1200 IPS, 300 nits, 45 % NTSC, 60 Hz, antirreflejo",
+     "grafica": "Intel UHD integrada",
+     "bateria": "50 Wh",
+     "peso": "1,59 kg",
+     "so": "Sin sistema operativo",
+     "teclado": "Español, sin retroiluminación",
+     "cargador": "No incluido (ficha del fabricante)",
+     "franja_presupuesto": null,
+     "amazon": "https://www.amazon.es/dp/B0GZHWG8WL?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "asus-tuf-gaming-a15-fa507nvr",
+   "nombre": "ASUS TUF Gaming A15 (FA507NVR-LP002)",
+   "url": "https://cualmeconviene.com/modelo/asus-tuf-gaming-a15-fa507nvr/",
+   "resumen": "Portátil gaming con RTX 4060 de 8 GB, Ryzen 7 7435HS, pantalla de 144 Hz y batería de 90 Wh. Llega sin Windows y pesa 2,2 kg.",
+   "para_quien": [
+    "Quien quiere jugar en 1080p a títulos actuales.",
+    "Quien busca un portátil gaming con batería grande para usarlo también fuera del escritorio.",
+    "Quien quiere ampliar la memoria más adelante: tiene dos ranuras y admite hasta 64 GB."
+   ],
+   "para_quien_no": [
+    "Quien no quiere instalar Windows: llega sin sistema operativo.",
+    "Quien lo va a llevar a diario en la mochila: 2,2 kg más un cargador de 240 W.",
+    "Quien quiere una pantalla luminosa: 250 nits se quedan justos cerca de una ventana.",
+    "Quien quiere la generación más reciente de gráficas: la RTX 4060 es de la serie 40."
+   ],
+   "conviene_saber": [
+    "Es un modelo de 2024: la RTX 4060 es de la generación anterior a las RTX 50.",
+    "Icecat indica 2 ranuras de memoria y un máximo de 64 GB.",
+    "Tiene HDMI 2.1, Ethernet y dos USB-C con salida de vídeo y carga (Icecat no detalla si lo hacen los dos).",
+    "ASUS no publica en esta ficha el tipo de panel de la pantalla."
+   ],
+   "fuente": {
+    "nombre": "Icecat (ficha de ASUS, 90NR0JK5-M00440)",
+    "url": "https://icecat.biz/es/search?keyword=FA507NVR-LP002"
+   },
+   "notas_datos": "La ficha de Icecat no indica el tipo de panel ni si el teclado es retroiluminado.",
+   "versiones": [
+    {
+     "asin": "B0D41QM31Q",
+     "ref": "90NR0JK5-M00440",
+     "cpu": "AMD Ryzen 7 7435HS (8 núcleos, hasta 4,5 GHz)",
+     "ram": "16 GB DDR5-4800 (dos ranuras, hasta 64 GB)",
+     "almacenamiento": "512 GB SSD NVMe",
+     "pantalla": "15,6\" Full HD, 144 Hz, 250 nits, 100 % sRGB, antirreflejo",
+     "grafica": "NVIDIA GeForce RTX 4060 8 GB",
+     "bateria": "90 Wh",
+     "peso": "2,2 kg",
+     "so": "Sin sistema operativo",
+     "teclado": "Español (según la ficha de Icecat)",
+     "cargador": "Incluido, 240 W (Icecat)",
+     "franja_presupuesto": null,
+     "amazon": "https://www.amazon.es/dp/B0D41QM31Q?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "asus-vivobook-15-f1504",
+   "nombre": "ASUS Vivobook 15 (F1504)",
+   "url": "https://cualmeconviene.com/modelo/asus-vivobook-15-f1504/",
+   "resumen": "Portátil de 15,6 pulgadas para casa y estudios, con 16 GB, 512 GB, teclado numérico y 1,7 kg. Batería pequeña, de 42 Wh.",
+   "para_quien": [
+    "Uso en casa: navegar, ofimática, videollamadas, ver series.",
+    "Quien trabaja con números y quiere teclado numérico.",
+    "Quien quiere un 15,6 pulgadas sencillo y prefiere elegir si viene con Windows o no."
+   ],
+   "para_quien_no": [
+    "Quien pasa el día fuera de casa sin enchufe: 42 Wh es poca batería.",
+    "Quien edita fotos: la pantalla cubre el 45 % NTSC.",
+    "Quien trabaja cerca de una ventana: 250 nits se quedan cortos.",
+    "Quien juega: gráfica integrada."
+   ],
+   "conviene_saber": [
+    "Solo la versión BQ111W trae Windows 11 Home; las otras dos llegan sin sistema operativo.",
+    "Icecat indica una sola ranura de memoria; en el F1504MA admite hasta 32 GB y en el F1504VA el máximo es 16 GB.",
+    "Carga por USB-C.",
+    "El HDMI es 1.4: con un monitor 4K se queda en 30 Hz."
+   ],
+   "fuente": {
+    "nombre": "Icecat (fichas de ASUS)",
+    "url": "https://icecat.biz/es/search?keyword=F1504MA-BQ316"
+   },
+   "notas_datos": "Icecat no indica el tipo de panel. Para el F1504VA-BQ360 las dos fichas de Icecat no coinciden en el tipo de memoria (DDR4 o DDR5), así que no lo damos.",
+   "versiones": [
+    {
+     "nombre": "F1504MA-BQ316, Core 5 320, sin Windows",
+     "asin": "B09BZF8L6F",
+     "ref": "F1504MA-BQ316",
+     "cpu": "Intel Core 5 320 (hasta 4,6 GHz)",
+     "ram": "16 GB DDR5 (una ranura, hasta 32 GB)",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "15,6\" Full HD 1920x1080, 250 nits, 45 % NTSC, 60 Hz, antirreflejo",
+     "grafica": "Intel integrada",
+     "bateria": "42 Wh",
+     "peso": "1,7 kg",
+     "so": "Sin sistema operativo",
+     "teclado": "Español, con teclado numérico",
+     "cargador": "48 W (Icecat)",
+     "franja_presupuesto": null,
+     "amazon": "https://www.amazon.es/dp/B09BZF8L6F?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "F1504MA-BQ111W, Core 5 320, Windows 11 Home",
+     "asin": "B09BZBSGXM",
+     "ref": "F1504MA-BQ111W",
+     "cpu": "Intel Core 5 320 (hasta 4,6 GHz)",
+     "ram": "16 GB DDR5 (una ranura, hasta 32 GB)",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "15,6\" Full HD 1920x1080, 250 nits, 45 % NTSC, 60 Hz, antirreflejo",
+     "grafica": "Intel integrada",
+     "bateria": "42 Wh",
+     "peso": "1,7 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español, con teclado numérico",
+     "cargador": "Sin dato en Icecat",
+     "franja_presupuesto": null,
+     "amazon": "https://www.amazon.es/dp/B09BZBSGXM?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "F1504VA-BQ360, Core 7 150U, sin Windows",
+     "asin": "B0GFF6FBJW",
+     "ref": "F1504VA-BQ360",
+     "cpu": "Intel Core 7 150U (hasta 5,4 GHz)",
+     "ram": "16 GB (una ranura, máximo 16 GB)",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "15,6\" Full HD 1920x1080, 250 nits, 45 % NTSC, 60 Hz, antirreflejo",
+     "grafica": "Intel integrada",
+     "bateria": "42 Wh",
+     "peso": "1,7 kg",
+     "so": "Sin sistema operativo",
+     "teclado": "Español, con teclado numérico",
+     "cargador": "48 W (Icecat)",
+     "franja_presupuesto": null,
+     "amazon": "https://www.amazon.es/dp/B0GFF6FBJW?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "apple-macbook-pro-14-m5-pro",
+   "nombre": "Apple MacBook Pro 14\" (M5 Pro)",
+   "url": "https://cualmeconviene.com/modelo/apple-macbook-pro-14-m5-pro/",
+   "resumen": "El MacBook Pro de 14 pulgadas con M5 Pro: 24 GB, pantalla XDR de 120 Hz, hasta 22 horas de vídeo según Apple y 1,6 kg. Para trabajo profesional con foto, vídeo o código.",
+   "para_quien": [
+    "Profesionales de vídeo, foto, audio o desarrollo que trabajan con macOS.",
+    "Quien conecta varios monitores: admite hasta tres pantallas externas según Apple.",
+    "Quien necesita tarjetas SD y HDMI sin adaptadores."
+   ],
+   "para_quien_no": [
+    "Quien usa el portátil para ofimática, navegación y estudios: el MacBook Air M5 cubre eso con menos peso y presupuesto.",
+    "Quien juega a títulos de PC.",
+    "Quien espera cargador en la caja: Apple lo vende por separado."
+   ],
+   "conviene_saber": [
+    "Apple vende el adaptador de corriente aparte; pide uno de 70 W como mínimo y de 96 W o más para la carga rápida.",
+    "La memoria no se amplía después: 24 GB es el punto de partida de estas versiones.",
+    "El MacBook Pro de 14 pulgadas base de Apple ya lleva chip M6; esta ficha es la del M5 Pro.",
+    "Apple anuncia hasta 22 horas de vídeo en streaming y 14 de navegación web con el M5 Pro."
+   ],
+   "fuente": {
+    "nombre": "Apple España",
+    "url": "https://www.apple.com/es/macbook-pro/specs/"
+   },
+   "notas_datos": "Memoria, almacenamiento y color de cada versión salen del anuncio de Amazon.es y coinciden con las configuraciones que publica Apple. El MacBook Pro de 14 pulgadas base de Apple ya lleva chip M6; esta ficha es la del M5 Pro.",
+   "versiones": [
+    {
+     "nombre": "24 GB, 1 TB, negro espacial",
+     "asin": "B0GR1NZFNK",
+     "cpu": "Apple M5 Pro (CPU de 15 núcleos, GPU de 16)",
+     "ram": "24 GB unificada",
+     "almacenamiento": "1 TB SSD",
+     "pantalla": "14,2\" Liquid Retina XDR 3024x1964, 120 Hz, 1000 nits sostenidos (1600 de pico en HDR)",
+     "grafica": "Integrada (16 núcleos)",
+     "bateria": "72,4 Wh",
+     "peso": "1,6 kg",
+     "so": "macOS",
+     "teclado": "Español, retroiluminado, con Touch ID (versión vendida en Amazon.es)",
+     "cargador": "Adaptador no incluido (Apple lo vende por separado; pide 70 W como mínimo); incluye cable de USB-C a MagSafe 3 de 2 m",
+     "franja_presupuesto": null,
+     "amazon": "https://www.amazon.es/dp/B0GR1NZFNK?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "24 GB, 2 TB, plata",
+     "asin": "B0GR19XP7N",
+     "cpu": "Apple M5 Pro (CPU de 15 núcleos, GPU de 16)",
+     "ram": "24 GB unificada",
+     "almacenamiento": "2 TB SSD",
+     "pantalla": "14,2\" Liquid Retina XDR 3024x1964, 120 Hz, 1000 nits sostenidos (1600 de pico en HDR)",
+     "grafica": "Integrada (16 núcleos)",
+     "bateria": "72,4 Wh",
+     "peso": "1,6 kg",
+     "so": "macOS",
+     "teclado": "Español, retroiluminado, con Touch ID (versión vendida en Amazon.es)",
+     "cargador": "Adaptador no incluido (Apple lo vende por separado; pide 70 W como mínimo); incluye cable de USB-C a MagSafe 3 de 2 m",
+     "franja_presupuesto": null,
+     "amazon": "https://www.amazon.es/dp/B0GR19XP7N?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "24 GB, 2 TB, negro espacial",
+     "asin": "B0GR1KK8VP",
+     "cpu": "Apple M5 Pro (CPU de 15 núcleos, GPU de 16)",
+     "ram": "24 GB unificada",
+     "almacenamiento": "2 TB SSD",
+     "pantalla": "14,2\" Liquid Retina XDR 3024x1964, 120 Hz, 1000 nits sostenidos (1600 de pico en HDR)",
+     "grafica": "Integrada (16 núcleos)",
+     "bateria": "72,4 Wh",
+     "peso": "1,6 kg",
+     "so": "macOS",
+     "teclado": "Español, retroiluminado, con Touch ID (versión vendida en Amazon.es)",
+     "cargador": "Adaptador no incluido (Apple lo vende por separado; pide 70 W como mínimo); incluye cable de USB-C a MagSafe 3 de 2 m",
+     "franja_presupuesto": null,
+     "amazon": "https://www.amazon.es/dp/B0GR1KK8VP?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-book4-15",
+   "nombre": "Samsung Galaxy Book4 15,6\" (NP750XGJ-KG2ES)",
+   "url": "https://cualmeconviene.com/modelo/samsung-galaxy-book4-15/",
+   "resumen": "Portátil de 15,6 pulgadas fino (15,4 mm) y ligero para su tamaño (1,55 kg), con Core i5-1335U, 16 GB, 512 GB, teclado numérico y Windows 11 Home.",
+   "para_quien": [
+    "Quien quiere un 15,6 pulgadas con teclado numérico que pese poco para su tamaño.",
+    "Quien quiere Windows incluido y no complicarse con la instalación.",
+    "Uso en casa y en la oficina: ofimática, navegación, videollamadas."
+   ],
+   "para_quien_no": [
+    "Quien necesitará más de 16 GB: la memoria va soldada.",
+    "Quien edita fotos y quiere saber la calidad de pantalla de antemano: Samsung no publica brillo ni cobertura de color en la ficha que hemos consultado.",
+    "Quien juega: gráfica integrada."
+   ],
+   "conviene_saber": [
+    "La memoria va soldada: 16 GB es lo que tendrá siempre.",
+    "Carga por USB-C con un cargador de 45 W.",
+    "El procesador es de la generación 13 de Intel, anterior a la serie Core Ultra.",
+    "Trae Windows 11 Home."
+   ],
+   "fuente": {
+    "nombre": "Icecat (ficha de Samsung, NP750XGJ-KG2ES)",
+    "url": "https://icecat.biz/es/search?keyword=NP750XGJ-KG2ES"
+   },
+   "notas_datos": "Asociamos el anuncio de Amazon.es a la referencia NP750XGJ-KG2ES por su configuración (i5-1335U, 16 GB, 512 GB, Windows 11 Home); Amazon no muestra el código de modelo. Icecat no indica tipo de panel ni brillo.",
+   "versiones": [
+    {
+     "asin": "B0D6ZKJVSB",
+     "ref": "NP750XGJ-KG2ES",
+     "cpu": "Intel Core i5-1335U",
+     "ram": "16 GB LPDDR4x soldada",
+     "almacenamiento": "512 GB SSD",
+     "pantalla": "15,6\" Full HD 1920x1080",
+     "grafica": "Intel integrada",
+     "bateria": "54 Wh",
+     "peso": "1,55 kg",
+     "so": "Windows 11 Home",
+     "teclado": "Español, con teclado numérico (según el anuncio de Amazon.es)",
+     "cargador": "45 W por USB-C (Icecat)",
+     "franja_presupuesto": null,
+     "amazon": "https://www.amazon.es/dp/B0D6ZKJVSB?tag=cualmeconviene-21"
+    }
+   ]
+  },
+  {
+   "slug": "lenovo-legion-5-15ahp11",
+   "nombre": "Lenovo Legion 5 15AHP11 (Gen 11)",
+   "url": "https://cualmeconviene.com/modelo/lenovo-legion-5-15ahp11/",
+   "resumen": "Portátil gaming de 15,3 pulgadas con pantalla OLED de 165 Hz, RTX 5050 o 5060 a 115 W, 80 Wh y solo 1,87 kg. Llega sin Windows.",
+   "para_quien": [
+    "Quien juega y también lo lleva a clase o al trabajo: 1,87 kg es poco para un gaming.",
+    "Quien quiere una pantalla OLED con buen color para jugar, ver series y editar.",
+    "Quien prefiere una gráfica de la generación actual a 115 W."
+   ],
+   "para_quien_no": [
+    "Quien no quiere instalar Windows: llega sin sistema operativo.",
+    "Quien trabaja cerca de ventanas: la pantalla OLED tiene acabado brillante y refleja.",
+    "Quien necesita lector de tarjetas SD: no tiene."
+   ],
+   "conviene_saber": [
+    "La versión RTX 5060 rinde más en juegos que la RTX 5050 con el mismo chasis, pantalla y batería.",
+    "La memoria va en módulos: dos ranuras y hasta 32 GB.",
+    "Tiene dos USB4 que cargan el portátil y sacan vídeo, además de HDMI 2.1 y Ethernet."
+   ],
+   "fuente": {
+    "nombre": "Lenovo PSREF",
+    "url": "https://psref.lenovo.com/detail/Legion_5_15AHP11?M=83Q70040SP"
+   },
+   "notas_datos": "",
+   "versiones": [
+    {
+     "nombre": "RTX 5050",
+     "asin": "B0GZKRBLPW",
+     "ref": "83Q70040SP",
+     "cpu": "AMD Ryzen 7 250 (8 núcleos, hasta 5,1 GHz)",
+     "ram": "16 GB DDR5-5600 (dos ranuras, hasta 32 GB)",
+     "almacenamiento": "512 GB SSD PCIe 4.0 (con hueco para un segundo SSD)",
+     "pantalla": "15,3\" OLED 2560x1600, 165 Hz, 500 nits (1000 de pico en HDR), 100 % DCI-P3, brillante",
+     "grafica": "NVIDIA GeForce RTX 5050 8 GB (115 W)",
+     "bateria": "80 Wh",
+     "peso": "1,87 kg",
+     "so": "Sin sistema operativo",
+     "teclado": "Español, retroiluminado RGB (una zona)",
+     "cargador": "Incluido, 245 W (ficha del fabricante)",
+     "franja_presupuesto": null,
+     "amazon": "https://www.amazon.es/dp/B0GZKRBLPW?tag=cualmeconviene-21"
+    },
+    {
+     "nombre": "RTX 5060",
+     "asin": "B0GZJ2TYJH",
+     "ref": "83Q70042SP",
+     "cpu": "AMD Ryzen 7 250 (8 núcleos, hasta 5,1 GHz)",
+     "ram": "16 GB DDR5-5600 (dos ranuras, hasta 32 GB)",
+     "almacenamiento": "512 GB SSD PCIe 4.0 (con hueco para un segundo SSD)",
+     "pantalla": "15,3\" OLED 2560x1600, 165 Hz, 500 nits (1000 de pico en HDR), 100 % DCI-P3, brillante",
+     "grafica": "NVIDIA GeForce RTX 5060 8 GB (115 W)",
+     "bateria": "80 Wh",
+     "peso": "1,87 kg",
+     "so": "Sin sistema operativo",
+     "teclado": "Español, retroiluminado RGB (una zona)",
+     "cargador": "Incluido, 245 W (ficha del fabricante)",
+     "franja_presupuesto": null,
+     "amazon": "https://www.amazon.es/dp/B0GZJ2TYJH?tag=cualmeconviene-21"
+    }
+   ]
+  }
+ ],
+ "guias": [
+  {
+   "slug": "baratos",
+   "titulo": "Portátiles baratos: qué comprar por menos de 500 € y qué sacrificas",
+   "url": "https://cualmeconviene.com/portatiles/baratos/",
+   "criterio": "Precio en Amazon.es por debajo de 500 € el 28 de noviembre de 2026, versión con teclado español vendida por Amazon y datos técnicos verificados con el fabricante. El precio cambia a diario: el botón lleva al precio actual.",
+   "modelos": [
+    {
+     "slug": "lenovo-chromebook-14-gen-11",
+     "asin": "B0GZKTKWVN",
+     "por_que": "La mejor pantalla de esta franja: 1920x1200 y 400 nits. Elige la versión de 8 GB; la memoria no se amplía."
+    },
+    {
+     "slug": "hp-chromebook-14a-nm0000",
+     "asin": "B0H2WHDJ2F",
+     "por_que": "La alternativa de HP, con pantalla Full HD de 300 nits y 1,35 kg. También en 4 GB, más justa."
+    },
+    {
+     "slug": "hp-chromebook-x360-14b-cd0000",
+     "asin": "B0DBM5WYJH",
+     "por_que": "Si quieres pantalla táctil y modo tableta. Solo 4 GB y 250 nits: es su peaje."
+    },
+    {
+     "slug": "lenovo-ideapad-slim-3-15amn8",
+     "asin": "B0HN5TDC4J",
+     "por_que": "Windows 11 y 512 GB, pero pantalla TN de 250 nits y 8 GB soldados. Solo si necesitas Windows y no puedes subir."
+    },
+    {
+     "slug": "lenovo-ideapad-slim-3-15abr8",
+     "asin": "B0H8YZXP2F",
+     "por_que": "Procesador de 6 núcleos, sin sistema operativo. Para quien ya tiene licencia de Windows o usa Linux."
+    }
+   ]
+  },
+  {
+   "slug": "chromebook",
+   "titulo": "Qué Chromebook comprar: 3 modelos con teclado español y para quién es cada uno",
+   "url": "https://cualmeconviene.com/portatiles/chromebook/",
+   "criterio": "Chromebook vendidos por Amazon.es con teclado español a 28 de noviembre de 2026 y datos técnicos verificados con Lenovo PSREF y la ficha de HP. No hemos incluido Chromebook de importación (teclado inglés, italiano o francés), que abundan en Amazon.",
+   "modelos": [
+    {
+     "slug": "lenovo-chromebook-14-gen-11",
+     "asin": "B0GZKTKWVN",
+     "por_que": "Pantalla 16:10 de 400 nits y 50 Wh de batería. El más completo de los tres en su versión de 8 GB."
+    },
+    {
+     "slug": "hp-chromebook-14a-nm0000",
+     "asin": "B0H2WHDJ2F",
+     "por_que": "El más ligero de los tres (1,35 kg). Pantalla Full HD de 300 nits, correcta en interior."
+    },
+    {
+     "slug": "hp-chromebook-x360-14b-cd0000",
+     "asin": "B0DBM5WYJH",
+     "por_que": "El único convertible: pantalla táctil que gira 360 grados. Con 4 GB y 250 nits, para uso sencillo."
+    }
+   ]
+  },
+  {
+   "slug": "menos-de-700-euros",
+   "titulo": "Portátiles por menos de 700 €: los que traen 16 GB y 512 GB",
+   "url": "https://cualmeconviene.com/portatiles/menos-de-700-euros/",
+   "criterio": "Precio en Amazon.es entre 500 y 700 € el 28 de noviembre de 2026, 16 GB y 512 GB como mínimo, versión española vendida por Amazon y datos verificados con el fabricante.",
+   "modelos": [
+    {
+     "slug": "lenovo-ideapad-slim-3-15iwc11",
+     "asin": "B0H8YRFL38",
+     "por_que": "Pantalla IPS de 400 nits en 16:10 y 16 GB en un módulo ampliable. El más equilibrado si no te importa que el teclado no tenga luz."
+    },
+    {
+     "slug": "hp-omnibook-3-14-snapdragon",
+     "asin": "B0GYQ36H8J",
+     "por_que": "60 Wh en 1,42 kg: la batería más grande de esta página. Procesador ARM: revisa tus programas."
+    },
+    {
+     "slug": "acer-aspire-go-15-ag15-42p",
+     "asin": "B089GTKJBH",
+     "por_que": "8 núcleos y 16 GB ampliables hasta 32 GB, a cambio de una pantalla TN y 1,78 kg."
+    },
+    {
+     "slug": "hp-omnibook-3-16",
+     "asin": "B0GQZ67HHZ",
+     "por_que": "Si quieres pantalla de 16 pulgadas. Batería pequeña (41 Wh): mejor para la mesa."
+    }
+   ]
+  },
+  {
+   "slug": "menos-de-1000-euros",
+   "titulo": "Portátiles por menos de 1.000 €: cuál elegir según el uso",
+   "url": "https://cualmeconviene.com/portatiles/menos-de-1000-euros/",
+   "criterio": "Precio en Amazon.es entre 700 y 1.000 € el 28 de noviembre de 2026, versión española y datos verificados con el fabricante.",
+   "modelos": [
+    {
+     "slug": "apple-macbook-neo",
+     "asin": "B0GR6CC1CZ",
+     "por_que": "El Mac más barato: pantalla de 500 nits y 1,23 kg. Sus 8 GB no se amplían."
+    },
+    {
+     "slug": "hp-omnibook-5-flip-14",
+     "asin": "B0H2W7XC72",
+     "por_que": "Convertible con 68 Wh de batería e Intel Core Ultra 5 322."
+    },
+    {
+     "slug": "acer-nitro-v-15-anv15-52",
+     "asin": "B0F191D3C9",
+     "por_que": "RTX 5050 a 75 W y pantalla de 165 Hz. Viene sin Windows."
+    },
+    {
+     "slug": "lenovo-loq-15ahp9",
+     "asin": "B0HBXCF2HS",
+     "por_que": "Gaming de entrada con RTX 3050 de 6 GB. Sin Windows y con gráfica de dos generaciones atrás."
+    }
+   ]
+  },
+  {
+   "slug": "para-estudiantes",
+   "titulo": "Portátiles para estudiantes: ligeros, con 16 GB y por menos de 800 €",
+   "url": "https://cualmeconviene.com/portatiles/para-estudiantes/",
+   "criterio": "16 GB de memoria, precio en Amazon.es por debajo de 800 € el 28 de noviembre de 2026, sin gráfica dedicada, versión española vendida por Amazon y datos técnicos verificados con el fabricante (fichas de ASUS y HP en Open Icecat y Lenovo PSREF). Ordenados de menos a más peso.",
+   "modelos": [
+    {
+     "slug": "asus-zenbook-14-oled-ux3480qa",
+     "asin": "B09CDQ4BQL",
+     "por_que": "1,1 kg, pantalla OLED y 50 Wh. Solo 256 GB: pensado para quien trabaja en la nube."
+    },
+    {
+     "slug": "hp-omnibook-5-14-oled",
+     "asin": "B0GYQ9SJT7",
+     "por_que": "1,29 kg, OLED, 59 Wh, 512 GB y teclado retroiluminado."
+    },
+    {
+     "slug": "hp-omnibook-3-14-snapdragon",
+     "asin": "B0GYQ36H8J",
+     "por_que": "1,42 kg y la batería más grande de la página, 60 Wh."
+    },
+    {
+     "slug": "asus-vivobook-14-f1407qa",
+     "asin": "B09B1TSWQY",
+     "por_que": "1,49 kg, 50 Wh y 512 GB. La alternativa de ASUS al OmniBook 3 14."
+    },
+    {
+     "slug": "lenovo-ideapad-slim-3-15iwc11",
+     "asin": "B0H8YRFL38",
+     "por_que": "1,59 kg y pantalla de 15,3 pulgadas. Procesador Intel y memoria ampliable: para carreras con programas de Windows."
+    }
+   ]
+  },
+  {
+   "slug": "calidad-precio",
+   "titulo": "Portátiles calidad-precio: los que más dan por lo que cuestan",
+   "url": "https://cualmeconviene.com/portatiles/calidad-precio/",
+   "criterio": "16 GB y 512 GB como mínimo, pantalla IPS u OLED, versión española vendida por Amazon a 28 de noviembre de 2026 y datos del fabricante.",
+   "modelos": [
+    {
+     "slug": "lenovo-ideapad-slim-3-15iwc11",
+     "asin": "B0H8YRFL38",
+     "por_que": "IPS de 400 nits, 16 GB ampliables hasta 32 GB y Windows 11."
+    },
+    {
+     "slug": "hp-omnibook-5-14-oled",
+     "asin": "B0GYQ9SJT7",
+     "por_que": "OLED, 59 Wh y 1,29 kg con 16 GB y 512 GB. Procesador ARM: comprueba que tus programas funcionan."
+    },
+    {
+     "slug": "lenovo-yoga-slim-7-14akp11",
+     "asin": "B0H8YW4V6B",
+     "por_que": "OLED, 70 Wh y 1,15 kg con 1 TB. Cuesta más, pero es difícil encontrar las tres cosas juntas."
+    },
+    {
+     "slug": "apple-macbook-air-13-m5",
+     "asin": "B0GR1SB84G",
+     "por_que": "16 GB, 500 nits y 53,8 Wh en 1,23 kg. Si usas macOS, es el punto de partida."
+    }
+   ]
+  },
+  {
+   "slug": "gaming",
+   "titulo": "Portátiles gaming: cuál comprar según la gráfica y el presupuesto",
+   "url": "https://cualmeconviene.com/portatiles/gaming/",
+   "criterio": "Portátiles con gráfica dedicada NVIDIA, versión española en Amazon.es a 28 de noviembre de 2026 (el Legion 5 y el TUF A15, a 7 de diciembre de 2026) y datos verificados con el fabricante (Lenovo PSREF, Acer, Dell y fichas de marca en Open Icecat).",
+   "modelos": [
+    {
+     "slug": "acer-nitro-v-15-anv15-52",
+     "asin": "B0F191D3C9",
+     "por_que": "RTX 5050 a 75 W y 165 Hz. Sin Windows."
+    },
+    {
+     "slug": "lenovo-loq-essential-15irx11",
+     "asin": "B0GZKPWVVH",
+     "por_que": "RTX 5050 a 65 W con Windows 11 incluido y procesador de 14 núcleos."
+    },
+    {
+     "slug": "msi-cyborg-15-a13ve",
+     "asin": "B0DBHSRY8V",
+     "por_que": "RTX 4050 en 1,98 kg. Sin Windows y vendido por un tercero."
+    },
+    {
+     "slug": "lenovo-legion-5-15ahp11",
+     "asin": "B0GZJ2TYJH",
+     "por_que": "Pantalla OLED de 165 Hz y RTX 5060 a 115 W en 1,87 kg, el más ligero de la página. Sin Windows; también hay versión con RTX 5050."
+    },
+    {
+     "slug": "asus-tuf-gaming-a15-fa507nvr",
+     "asin": "B0D41QM31Q",
+     "por_que": "RTX 4060 de 8 GB, 144 Hz y batería de 90 Wh. Modelo de 2024, 2,2 kg y sin Windows."
+    },
+    {
+     "slug": "alienware-15-da15260",
+     "asin": "B0H2P3SB3L",
+     "por_que": "RTX 5060 con Windows 11 y teclado en castellano. Hay versiones con RTX 5050 y 4050."
+    },
+    {
+     "slug": "asus-rog-strix-g18-g815",
+     "asin": "B0H1D5HMTR",
+     "por_que": "RTX 5070 Ti y pantalla de 18 pulgadas 2560x1600. 3,2 kg y sin sistema operativo."
+    },
+    {
+     "slug": "lenovo-loq-15ahp9",
+     "asin": "B0HBXCF2HS",
+     "por_que": "La entrada más barata: RTX 3050 de 6 GB y 144 Hz. Sin Windows."
+    }
+   ]
+  },
+  {
+   "slug": "mac",
+   "titulo": "Qué MacBook comprar: Neo, Air 13 o Air 15",
+   "url": "https://cualmeconviene.com/portatiles/mac/",
+   "criterio": "MacBook vendidos por Amazon.es con teclado español a 28 de noviembre de 2026, con datos técnicos de Apple. Los datos del MacBook Pro 14 M5 Pro los comprobamos el 7 de diciembre de 2026. Los modelos de importación quedan fuera.",
+   "modelos": [
+    {
+     "slug": "apple-macbook-neo",
+     "asin": "B0GR6CC1CZ",
+     "por_que": "Chip A18 Pro, 8 GB, pantalla de 13\" a 500 nits y 1,23 kg. Para navegar, estudiar y editar fotos de vez en cuando."
+    },
+    {
+     "slug": "apple-macbook-air-13-m5",
+     "asin": "B0GR1SB84G",
+     "por_que": "Chip M5 y 16 GB de base, batería de 53,8 Wh. El equilibrio de la gama."
+    },
+    {
+     "slug": "apple-macbook-air-15-m5",
+     "asin": "B0GR1QGFN5",
+     "por_que": "15,3 pulgadas, GPU de 10 núcleos de serie y 66,5 Wh de batería."
+    },
+    {
+     "slug": "apple-macbook-pro-14-m5-pro",
+     "asin": "B0GR1NZFNK",
+     "por_que": "Chip M5 Pro, 24 GB, pantalla XDR de 120 Hz y 72,4 Wh. Para trabajo profesional con vídeo, foto o código; para lo demás basta un Air."
+    }
+   ]
+  },
+  {
+   "slug": "pequenos",
+   "titulo": "Portátiles pequeños y ligeros: los mejores de 13 y 14 pulgadas",
+   "url": "https://cualmeconviene.com/portatiles/pequenos/",
+   "criterio": "Pantalla de 13 a 14 pulgadas, peso del fabricante de 1,45 kg o menos, Windows o macOS (los Chromebook ligeros están en su propia página) y versión española en Amazon.es a 28 de noviembre de 2026.",
+   "modelos": [
+    {
+     "slug": "asus-zenbook-14-oled-ux3480qa",
+     "asin": "B09CDQ4BQL",
+     "por_que": "1,1 kg con pantalla OLED y 16 GB, el más ligero de los que recomendamos. Solo 256 GB de almacenamiento."
+    },
+    {
+     "slug": "lenovo-yoga-slim-7-14akp11",
+     "asin": "B0H8YW4V6B",
+     "por_que": "1,15 kg y 70 Wh, con pantalla OLED y 1 TB. La batería más grande de esta página."
+    },
+    {
+     "slug": "apple-macbook-air-13-m5",
+     "asin": "B0GR1SB84G",
+     "por_que": "1,23 kg y 53,8 Wh, con 16 GB."
+    },
+    {
+     "slug": "apple-macbook-neo",
+     "asin": "B0GR6CC1CZ",
+     "por_que": "1,23 kg, el Mac más asequible. 8 GB."
+    },
+    {
+     "slug": "hp-omnibook-5-14-oled",
+     "asin": "B0GYQ9SJT7",
+     "por_que": "1,29 kg, OLED y 59 Wh con Windows 11."
+    },
+    {
+     "slug": "hp-omnibook-x-flip-14",
+     "asin": "B0HCXMM1RD",
+     "por_que": "1,4 kg siendo convertible, con pantalla táctil de 400 nits."
+    },
+    {
+     "slug": "hp-omnibook-3-14-snapdragon",
+     "asin": "B0GYQ36H8J",
+     "por_que": "1,42 kg y 60 Wh con 16 GB y Windows 11."
+    }
+   ]
+  },
+  {
+   "slug": "2-en-1-y-tactiles",
+   "titulo": "Portátiles 2 en 1 y táctiles: tres convertibles verificados",
+   "url": "https://cualmeconviene.com/portatiles/2-en-1-y-tactiles/",
+   "criterio": "Pantalla táctil y bisagra de 360 grados confirmadas por el fabricante, versión española en Amazon.es a 28 de noviembre de 2026.",
+   "modelos": [
+    {
+     "slug": "hp-chromebook-x360-14b-cd0000",
+     "asin": "B0DBM5WYJH",
+     "por_que": "ChromeOS, 1,37 kg y la opción más barata. 4 GB y pantalla de 250 nits."
+    },
+    {
+     "slug": "hp-omnibook-5-flip-14",
+     "asin": "B0H2W7XC72",
+     "por_que": "Windows 11, Core Ultra 5 y 68 Wh. Pesa 1,65 kg."
+    },
+    {
+     "slug": "hp-omnibook-x-flip-14",
+     "asin": "B0HCXMM1RD",
+     "por_que": "1,4 kg, 400 nits y 1 TB. El más completo de los tres."
+    }
+   ]
+  }
+ ]
+}
